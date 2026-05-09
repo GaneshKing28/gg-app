@@ -1,0 +1,302 @@
+[
+  {
+    "input": "I feel burnt out and unmotivated",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm tired of being tired but the work doesn't stop",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "No time to waste, help me focus",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I need to do stuff but I'm completely wiped",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Haven't slept well and everything feels hard today",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Good vibes today, help me channel this into something useful",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Feeling really good and want to make the most of today",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "The pressure is getting to me, I don't know what to do first",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I have some tasks I need to sort out",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Tell me quickly what the most important thing is",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "There are too many things I need to do and I don't know which matters",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I have so much due tomorrow and I don't know where to start",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Feeling motivated and want to make progress on my goals",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Too tired to even start anything",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I've got 5 assignments and a presentation all due this week",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I haven't slept properly because of everything I need to do",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "What's the best way to approach my tasks?",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm so drained I can barely think",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Can you help me make a plan?",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "What should I do today?",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Work and uni at the same time is killing me",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Can you help me organise my day?",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I've got things to do, not sure where to start",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I only have 2 hours before my deadline",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Everything is piling up and I feel like I can't breathe",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I feel great and ready to tackle everything on my list",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I've got 30 minutes before I need to leave",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm ready to crush it today, let's go!",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm exhausted but I still have things to do",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I feel stuck because everything feels urgent",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Help me plan my week",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "My deadlines are all clashing and I'm panicking",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Today feels like a productive day, let's plan it out",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm really struggling with all this work pressure",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Short on time, what's the move?",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I need to get a few things done today",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm completely lost with how much I have to handle",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I want to have the most productive day possible",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Everything is taking twice as long because I'm so tired",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I feel like I'm failing at everything right now",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Everything needs to happen at once and I can't cope",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I genuinely don't know where to begin, there's just too much",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Quick, what should I do first? I have no time",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "My meeting starts in an hour and I haven't prepared",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm running on empty but I need to keep going",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I feel so overwhelmed I can't even make a list",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I need to get through this fast",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm drowning in tasks and nothing is getting done",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "My to-do list never ends and it's making me freeze up",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I've got loads on my plate and I feel paralysed",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Let's do this! I've got energy and focus today",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Running out of time, need to prioritise NOW",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I want to be productive today",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "There's too much happening at once, I'm stressed out",
+    "label": "stressed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "Help me figure out my priorities",
+    "label": "neutral",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I have too many responsibilities and not enough hours",
+    "label": "overwhelmed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm in a rush, just give me the key things",
+    "label": "rushed",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I slept badly and now I can't focus",
+    "label": "tired",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm pumped and want to smash my goals",
+    "label": "motivated",
+    "task": "tone_classification"
+  },
+  {
+    "input": "I'm in a great headspace and want to get loads done",
+    "label": "motivated",
+    "task": "tone_classification"
+  }
+]

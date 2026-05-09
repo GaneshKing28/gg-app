@@ -1,0 +1,252 @@
+[
+  {
+    "input": "Complete my lab report",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Catch up with a friend",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Clean my flat",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Check my bank statement",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Reply to all my work emails",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Sleep by 11pm",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Transfer money to savings",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Plan my weekend trip",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Renew my passport",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Call the client about the contract",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Pay my rent this week",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Cancel subscriptions I don't use",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Sort out my wardrobe",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Go for a 30 minute run",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Do my computer science assignment",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Pay back money I owe a friend",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Respond to personal messages",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Prepare slides for the client meeting",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Complete my performance review form",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Write a 2000 word essay on climate change",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Study for my maths exam",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Take my medication",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Submit the group project report",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Submit the coursework by Friday",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Book a dentist appointment",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Go to the gym",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Prepare for my seminar presentation",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Check if I was charged correctly",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Finish the code review before standup",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Fix the bug before deployment",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Look into student finance options",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Update the project timeline",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Create the onboarding document for new hires",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Set a budget for the month",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Do my physiotherapy exercises",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "I need to finish my dissertation chapter",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Call my mum",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Revise for my physics test",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Get a full night's sleep",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Book a GP appointment",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Cook a proper meal this week",
+    "label": "Personal",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Track my spending this week",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Drink 2 litres of water today",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Attend the team retrospective",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Send the quarterly report to my manager",
+    "label": "Work",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Meditate for 10 minutes",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Meal prep healthy food for the week",
+    "label": "Health",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "File my tax return",
+    "label": "Finance",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Read 3 research papers for literature review",
+    "label": "Academic",
+    "task": "task_categorisation"
+  },
+  {
+    "input": "Sort out my room",
+    "label": "Personal",
+    "task": "task_categorisation"
+  }
+]
